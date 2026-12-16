@@ -20,15 +20,6 @@ I enjoy building practical projects across low-level programming, web and mobile
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- Replace these with your own best projects -->
-- **[Project name](https://github.com/naimaelbaz/repo)**: one line on what it does and the tech used.
-- **[Project name](https://github.com/naimaelbaz/repo)**: one line on what it does and the tech used.
-- **[Project name](https://github.com/naimaelbaz/repo)**: one line on what it does and the tech used.
-
----
-
 ## 📊 Stats
 
 <p align="center">
