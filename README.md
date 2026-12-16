@@ -49,4 +49,4 @@ I enjoy building practical projects across low-level programming, web and mobile
 ## 📫 Contact
 
 - GitHub: [@naimaelbaz](https://github.com/naimaelbaz)
-- LinkedIn: [add your link](https://www.linkedin.com/in/your-profile)
+- LinkedIn: [naima el baz](https://www.linkedin.com/in/naima-el-baz/)
