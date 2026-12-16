@@ -5,7 +5,7 @@ I'm a software developer and 42 student with interests in full-stack development
 ## Skills
 
 - **Languages:** C, C++, Dart, JavaScript, TypeScript, Solidity
-- **Frameworks & Tools:** Flutter, React, TanStack Start, Node.js, Tailwind CSS
+- **Frameworks & Tools:** Flutter, React, Node.js, Tailwind CSS
 - **Systems & DevOps:** Linux, Docker, Kubernetes, K3s, K3d, Ansible, Nginx, WordPress
 - **Development:** Git, REST APIs, Bash, SQL, 3D graphics
 
