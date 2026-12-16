@@ -23,7 +23,9 @@ I enjoy building practical projects across low-level programming, web and mobile
 ## 📊 Stats
 
 <p align="center">
-  <img src="https://badge.mediaplus.ma/binary/nel-baz" alt="42 stats" />
+  <a href="https://github.com/naimaelbaz">
+    <img src="https://badge.mediaplus.ma/binary/nel-baz" alt="nel-baz's 42 stats" />
+  </a>
 </p>
 
 <p align="center">
