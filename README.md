@@ -15,9 +15,9 @@ I'm a software developer and 42 student with interests in full-stack development
 
 ## GitHub Stats
 
-| GitHub Stats | Top Languages |
-| --- | --- |
-| [![GitHub stats](https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true)](https://github.com/naimaelbaz) | [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=naimaelbaz&layout=compact)](https://github.com/naimaelbaz) |
+  GitHub Stats   Top Languages
+
+  [![GitHub stats](https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true)](https://github.com/naimaelbaz)   [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=naimaelbaz&layout=compact)](https://github.com/naimaelbaz)  
 
 [![GitHub streak](https://streak-stats.demolab.com?user=naimaelbaz)](https://github.com/naimaelbaz)
 
