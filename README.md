@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=240&section=header&text=Naima%20El%20Baz&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%2042%20Student&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C5&height=220&section=header&text=Naima%20El%20Baz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%2042%20Student&descAlignY=58&descSize=18" width="100%" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=D16B91&center=true&vCenter=true&width=620&height=50&lines=Building+things+with+logic%2C+creativity+%26+magic+%E2%9C%A8;Full-Stack+%C2%B7+Mobile+%C2%B7+DevOps+%C2%B7+Infrastructure;Always+curious%2C+always+creating+%F0%9F%8C%B8" alt="Typing animation" />
 
