@@ -3,7 +3,7 @@
 <div align="center">
 
 <img
-  src="./assets/github-header.png"
+  src="./assets/github-header2.png"
   width="100%"
   alt="Naima El Baz | Software Developer | 1337 Student"
 />
