@@ -75,16 +75,13 @@ Hello! I'm **Naima**, a software developer who loves turning ideas into real-wor
 
 <br/><br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=D16B91&icon_color=E89AB5&text_color=765466&ring_color=E89AB5&include_all_commits=true&border_radius=16" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimaelbaz&layout=compact&hide_border=true&bg_color=FFF5F8&title_color=D16B91&text_color=765466&border_radius=16" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=D16B91&icon_color=E89AB5&text_color=765466&ring_color=E89AB5&include_all_commits=true" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimaelbaz&layout=compact&hide_border=true&bg_color=FFF5F8&title_color=D16B91&text_color=765466" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=naimaelbaz&hide_border=true&background=FFF5F8&ring=E89AB5&fire=D16B91&currStreakLabel=D16B91&sideLabels=765466&dates=B58FA1&currStreakNum=765466&sideNums=765466&border_radius=16" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naimaelbaz&bg_color=FFF5F8&color=D16B91&line=E89AB5&point=765466&area=true&area_color=F4A7C5&hide_border=true&radius=16" alt="Contribution Graph" width="95%" />
+<img src="https://streak-stats.demolab.com?user=naimaelbaz&hide_border=true&background=FFF5F8&ring=E89AB5&fire=D16B91&currStreakLabel=D16B91&sideLabels=765466&dates=B58FA1&currStreakNum=765466&sideNums=765466" alt="GitHub Streak" />
 
 </div>
 
