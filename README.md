@@ -40,8 +40,8 @@ Hello! I'm **Naima**, a software developer who loves turning ideas into real-wor
     <td>DevOps, networking (BGP) & cloud technologies</td>
   </tr>
   <tr>
-    <td>🧩 <b>Passionate about</b></td>
-    <td>problem-solving & software architecture</td>
+    <td>🎨 <b>Passionate about</b></td>
+    <td>Creative Design & Problem-Solving</td>
   </tr>
   <tr>
     <td>✨ <b>Always</b></td>
