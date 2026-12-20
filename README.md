@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=F4A7C5&height=220&section=header&text=Naima%20El%20Baz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%2042%20Student&descAlignY=58&descSize=18" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A7C5,50:E89AB5,100:D16B91&height=240&section=header&text=Naima%20El%20Baz&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%2042%20Student&descAlignY=58&descSize=20" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=D16B91&center=true&vCenter=true&width=620&height=50&lines=Building+things+with+logic%2C+creativity+%26+magic+%E2%9C%A8;Full-Stack+%C2%B7+Mobile+%C2%B7+DevOps+%C2%B7+Infrastructure;Always+curious%2C+always+creating+%F0%9F%8C%B8" alt="Typing animation" />
 
@@ -71,12 +70,12 @@ Hello! I'm **Naima**, a software developer who loves turning ideas into real-wor
 <div align="center">
 
 <a href="https://github.com/naimaelbaz">
-  <img src="https://badge.mediaplus.ma/binary/nel-baz" alt="42 Network Stats" />
+  <img src="https://img.shields.io/badge/42-nel--baz-E89AB5?style=for-the-badge&logo=42&logoColor=white" alt="42 Network" />
 </a>
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=D16B91&icon_color=E89AB5&text_color=765466&ring_color=E89AB5&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=naimaelbaz&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=D16B91&icon_color=E89AB5&text_color=765466&ring_color=E89AB5" alt="GitHub Stats" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimaelbaz&layout=compact&hide_border=true&bg_color=FFF5F8&title_color=D16B91&text_color=765466" alt="Top Languages" />
 
@@ -109,6 +108,6 @@ I'd love to connect, collaborate, and share ideas with fellow developers!
 
 *Keep dreaming, keep coding, keep creating.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D16B91,50:E89AB5,100:F4A7C5&height=120&section=footer" width="100%" />
 
 </div>
